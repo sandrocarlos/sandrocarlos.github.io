@@ -124,7 +124,7 @@
         <section id="contact">
             <h2>Contact Me</h2>
 
-            <form>
+            <form id="contactForm">
                 <label for="name">Name:</label>
                 <input type="text" id="name" name="name">
                 <br><br>
@@ -192,7 +192,37 @@
                 let contactName = document.getElementById("name").value;
 
                 alert("Thank you, " + contactName + ", your message has been sent!");
+                
             });
+
+            // Add a new project description
+            let newProject = document.createElement("p");
+
+            newProject.textContent = "My latest project is SafePlate, an Android mobile application designed to help users find restaurants that accommodate food allergies.";
+
+            document.getElementById("projects").appendChild(newProject);
+
+            // Modify existing elements
+            document.querySelector("#projects h2").textContent = "My Software Development Projects";
+
+            document.getElementById("about").style.backgroundColor = "lightgray";
+
+            // Display a timed confirmation message
+            function submitMessage(event) {
+                event.preventDefault();
+
+                let statusMessage = document.createElement("p");
+                statusMessage.textContent = "Sending message...";
+
+                document.getElementById("contactForm").appendChild(statusMessage);
+
+                setTimeout(function() {
+                    statusMessage.textContent = "Message sent successfully!";
+                    statusMessage.style.color = "green";
+                }, 3000);
+            }
+
+            document.getElementById("contactForm").addEventListener("submit", submitMessage);
         </script>
 
     </body>
