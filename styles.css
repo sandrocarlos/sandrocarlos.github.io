@@ -1,0 +1,51 @@
+body {
+    background-color: white;
+    color: black;
+}
+
+.darkMode {
+    background-color: #222222;
+    color: white;
+}
+
+.darkMode a {
+    color: lightblue;
+}
+
+.darkMode #about {
+    background-color: #333333 !important;
+}
+
+#universityResources {
+    border: 2px solid steelblue;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+#personalProjects {
+    border: 2px solid green;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+/* Welcome modal styling */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    background-color: white;
+    color: black;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
